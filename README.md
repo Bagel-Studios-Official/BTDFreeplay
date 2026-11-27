@@ -6,7 +6,7 @@
 BTDFreeplay
 </h1>
 
-A BTD6 mod that adds a freeplay button so that you don't have to beat a normal game first
+A BTD6 mod that adds a freeplay button so that you don't have to beat a game first
 
 i dont know why i made this
 i mean it does have a purpose (not the best one but still) but lets be honest almost nobody is gonna use it
